@@ -1,0 +1,79 @@
+:root {
+  font-family: "Open Sans", sans-serif;
+}
+
+body {
+  background-color: #f5f4f0;
+}
+
+main {
+  box-sizing: border-box;
+  width: 1120px;
+  margin: 88px auto 65px auto;
+}
+
+img {
+  width: 100%;
+  border-radius: 28px;
+  height: 350px;
+  object-fit: cover;
+}
+
+.imagem1 {
+  height: 660px;
+}
+
+h1,
+h2,
+h3 {
+  font-weight: bold;
+  color: #1b1b1b;
+}
+h1 {
+  font-size: 36px;
+}
+
+h2 {
+  font-size: 32px;
+}
+h3 {
+  font-size: 28px;
+}
+p {
+  font-size: 16px;
+  color: #333333;
+}
+
+.headline {
+  font-size: 16px;
+  font-weight: bold;
+  color: #e1624f;
+}
+
+.bom-para {
+  color: #1b1b1b;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.descricao {
+  text-align: center;
+  font-style: italic;
+}
+
+.historia {
+  color: #0c51a7;
+}
+.familias {
+  color: #e5245e;
+}
+.casais {
+  color: #591b98;
+}
+.orcamento {
+  color: #E95E10;
+}
+
+li {
+  font-weight: bold;
+}
